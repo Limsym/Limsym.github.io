@@ -146,6 +146,8 @@ const translations = {
     section_contact: "建立联系",
     contact_intro: "欢迎围绕研究、跨学科协作或其他有意义的问题与我交流。",
     email_label: "EMAIL",
+    university_email_label: "西湖大学邮箱",
+    backup_email_label: "备用邮箱",
     phone_label: "PHONE",
     location_label: "LOCATION",
     location_full: "浙江 · 杭州 · 西湖区",
@@ -311,6 +313,8 @@ const translations = {
     section_contact: "Start a conversation",
     contact_intro: "I welcome conversations about research, interdisciplinary collaboration, and other meaningful questions.",
     email_label: "EMAIL",
+    university_email_label: "UNIVERSITY EMAIL",
+    backup_email_label: "ALTERNATE EMAIL",
     phone_label: "PHONE",
     location_label: "LOCATION",
     location_full: "Xihu · Hangzhou · Zhejiang",
@@ -428,6 +432,7 @@ function initializeProgress() {
 
 function initializeContactForm() {
   const form = document.getElementById("contact-form");
+  if (!form) return;
   const status = document.getElementById("form-status");
   const button = form.querySelector('button[type="submit"]');
   form.addEventListener("submit", async (event) => {
